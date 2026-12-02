@@ -1,6 +1,10 @@
 <div align="center">
 
+<img src="assets/banner.jpg" alt="An illuminated network of interconnected nodes" width="100%">
+
 # Divyansh Bhatia
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;duration=3200&amp;pause=1100&amp;color=58D5F7&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Exploring+graph+neural+networks;Building+recommendation+systems;Making+models+useful+in+the+real+world" alt="Exploring graph neural networks, recommendation systems, and applied machine learning">
 
 ### I build ML systems that learn from structure, sequences, and the real world.
 
@@ -103,6 +107,10 @@ VEGA combines a compact convolutional encoder with a recurrent module that carri
 </details>
 
 ## Toolkit
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,pytorch,fastapi,flask,react,ts,supabase,flutter&amp;perline=8" alt="Python, PyTorch, FastAPI, Flask, React, TypeScript, Supabase, Flutter" />
+</p>
 
 **ML & research** &nbsp; Python · PyTorch · PyTorch Geometric · Graph Neural Networks · Transformers · Computer Vision
 
